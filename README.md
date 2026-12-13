@@ -10,3 +10,10 @@
 - Combat interactions and HP / Level status updates
 - Enemy movement/AI and area progression (bridge, water, castle area)
 - In-game STATS UI panel toggle
+
+
+## Controls
+
+- **Move:** `W`, `A`, `S`, `D`
+- **Attack:** `Space` / `J`
+- **Pause:** `P`
